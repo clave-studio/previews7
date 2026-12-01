@@ -1,0 +1,479 @@
+<!DOCTYPE html>
+<html lang="es" data-l="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Alea Skincare &amp; Head Spa · Spa capilar y cuidado de la piel en North Miami</title>
+<meta name="description" content="Tu refugio de belleza y relajación en North Miami. Especialistas en spa capilar y cuidado de la piel. Reserva en Booksy o por WhatsApp.">
+<meta name="theme-color" content="#F7F1EC">
+<meta name="robots" content="noindex">
+<meta property="og:title" content="Alea Skincare &amp; Head Spa · North Miami">
+<meta property="og:description" content="Tu refugio de belleza y relajación. Spa capilar, faciales y bienestar en North Miami.">
+<meta property="og:image" content="hero-desktop.jpg">
+<link rel="preload" as="image" href="hero-desktop.jpg" media="(min-width:768px)">
+<link rel="preload" as="image" href="hero-mobile.jpg" media="(max-width:767px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F7F1EC;--bg2:#EFE4DB;--card:#FDF9F6;--ink:#2C211C;--mut:#7A6A62;
+  --line:rgba(44,33,28,.12);--a:#B07A6A;--ad:#6E3F36;--al:#E8D0C6;--at:#F3E4DA;
+  --gold:#C4A07A;--nav:86px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-family:Outfit,"Segoe UI",system-ui,sans-serif;font-weight:400;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+section[id]{scroll-margin-top:calc(var(--nav) + 14px)}
+a{color:inherit;text-decoration:none}button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}img{display:block;max-width:100%}
+.ic{width:16px;height:16px;flex:none}
+.serif{font-family:Fraunces,Georgia,serif}
+.wrap{width:min(100%,1180px);margin:0 auto;padding:0 clamp(20px,4vw,48px)}
+html[data-l=en] .i-es,html[data-l=es] .i-en{display:none!important}
+
+/* nav */
+.nav{position:sticky;top:0;z-index:40;background:rgba(247,241,236,.92);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+.nav .in{height:var(--nav);display:grid;grid-template-columns:1fr auto 1fr;align-items:center;gap:16px}
+.nav .l,.nav .r{display:flex;align-items:center;gap:clamp(14px,2.2vw,32px)}
+.nav .r{justify-content:flex-end}
+.nav .l a{font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ink);opacity:.82}
+.nav .l a:hover{opacity:1;color:var(--ad)}
+.mark{text-align:center;line-height:1}
+.mark b{display:block;font-family:Fraunces,Georgia,serif;font-weight:500;font-size:clamp(22px,2.4vw,30px);letter-spacing:.28em;text-transform:uppercase}
+.mark small{display:block;margin-top:6px;font-size:9px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:var(--ad)}
+.pill{display:inline-flex;align-items:center;gap:8px;height:42px;padding:0 16px;border:1px solid rgba(44,33,28,.5);border-radius:999px;font-size:12px;font-weight:500;letter-spacing:.08em;white-space:nowrap;transition:.2s}
+.pill:hover{background:var(--ink);color:var(--bg)}
+.pill.bkp{background:var(--ad);border-color:var(--ad);color:#FFFCF8}
+.pill.bkp:hover{background:var(--ink);border-color:var(--ink)}
+.pill.wa{border-color:rgba(44,33,28,.35)}
+.lt{display:inline-flex;border:1px solid rgba(44,33,28,.3);border-radius:999px;padding:2px;gap:2px;font-size:10px;font-weight:500;letter-spacing:.14em}
+.lt button{padding:6px 8px;border-radius:999px;line-height:1;opacity:.7}
+.lt button[aria-pressed=true]{background:var(--ink);color:var(--bg);opacity:1}
+
+/* hero */
+.hero{position:relative;min-height:calc(100svh - var(--nav));display:grid;place-items:center;text-align:center;overflow:hidden;color:#FFFCF8;isolation:isolate}
+.hero .poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
+.hero::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(70% 58% at 50% 48%,rgba(40,26,22,.38),rgba(40,26,22,.12) 72%),linear-gradient(180deg,rgba(40,26,22,.12),rgba(40,26,22,.36))}
+.h-in{padding:clamp(56px,9vh,110px) 20px clamp(64px,10vh,120px);max-width:980px}
+.eyebrow{display:inline-flex;align-items:center;gap:14px;font-size:11px;font-weight:500;letter-spacing:.3em;text-transform:uppercase;color:#FFF6EE;text-shadow:0 1px 10px rgba(0,0,0,.25)}
+.eyebrow::before,.eyebrow::after{content:"";width:clamp(24px,5vw,56px);height:1px;background:currentColor;opacity:.6}
+.hero h1{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(42px,6.8vw,96px);line-height:.98;letter-spacing:-.01em;margin:22px 0 20px;text-shadow:0 2px 26px rgba(30,20,16,.32)}
+.hero h1 em{display:block;font-style:italic;font-weight:400;color:var(--at)}
+.sub{font-size:clamp(15px,1.35vw,18px);font-weight:300;max-width:46ch;margin:0 auto;color:#FFF8F1;text-shadow:0 1px 12px rgba(0,0,0,.3)}
+.cta{display:flex;flex-wrap:wrap;justify-content:center;gap:12px;margin-top:34px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:54px;padding:0 26px;border-radius:999px;font-size:12px;font-weight:500;letter-spacing:.16em;text-transform:uppercase;transition:.2s;white-space:nowrap}
+.btn-s{background:var(--ad);color:#FFFCF8;border:1px solid transparent}.btn-s:hover{background:var(--ink)}
+.btn-o{border:1px solid rgba(255,252,248,.78);color:#FFFCF8;background:rgba(255,252,248,.08);backdrop-filter:blur(3px)}.btn-o:hover{background:rgba(255,252,248,.2)}
+.trust{margin-top:26px;display:flex;flex-wrap:wrap;justify-content:center;gap:8px 22px;font-size:12.5px;letter-spacing:.05em;color:#FFF6EE;text-shadow:0 1px 10px rgba(0,0,0,.35)}
+.trust span{display:inline-flex;align-items:center;gap:8px}
+.trust .st{font-family:Fraunces,Georgia,serif;font-style:italic;font-size:16px}
+.dot{width:7px;height:7px;border-radius:50%;background:#9BD3A6;box-shadow:0 0 0 3px rgba(155,211,166,.25)}.dot.off{background:#E8B3A3;box-shadow:0 0 0 3px rgba(232,179,163,.25)}
+
+/* promo */
+.promo{padding:0 0 clamp(8px,2vw,16px);margin-top:-42px;position:relative;z-index:2}
+.promo .card{background:linear-gradient(135deg,#6E3F36 0%,#8A5448 55%,#A56B5A 100%);color:#FFF8F2;border-radius:clamp(20px,2.4vw,28px);padding:clamp(28px,4vw,44px) clamp(22px,4vw,48px);display:grid;grid-template-columns:1fr auto;gap:24px 40px;align-items:center;box-shadow:0 18px 50px rgba(80,40,32,.22)}
+.promo .k{font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase;color:#F3E4DA;margin-bottom:10px}
+.promo h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(28px,3.4vw,42px);line-height:1.1;margin-bottom:10px}
+.promo p{font-weight:300;font-size:15.5px;max-width:52ch;color:rgba(255,248,242,.9)}
+.promo .cta{margin-top:0;justify-content:flex-end}
+.promo .btn-s{background:#FFF8F2;color:var(--ad)}.promo .btn-s:hover{background:#fff;color:var(--ink)}
+.promo .btn-o{border-color:rgba(255,248,242,.55)}
+
+/* shared */
+.orn{display:flex;align-items:center;justify-content:center;gap:16px;color:var(--ad);font-size:11px;font-weight:500;letter-spacing:.28em;text-transform:uppercase}
+.orn::before,.orn::after{content:"";width:48px;height:1px;background:currentColor;opacity:.45}
+h2{font-family:Fraunces,Georgia,serif;font-weight:400;font-size:clamp(34px,4.5vw,58px);line-height:1.04;text-align:center;margin:16px 0 12px}
+h2 em{font-style:italic;color:var(--ad)}
+.lede{text-align:center;color:var(--mut);font-size:15px;max-width:50ch;margin:0 auto}
+
+/* about */
+.about{padding:clamp(72px,10vw,128px) 0 clamp(24px,3vw,40px)}
+.ab{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(28px,5vw,72px);align-items:center;margin-top:clamp(36px,5vw,64px)}
+.ab .copy{text-align:left}
+.ab .copy .orn{justify-content:flex-start}
+.ab .copy .orn::before{display:none}
+.ab h2{text-align:left}
+.ab .lede{text-align:left;margin:0;font-size:16.5px;line-height:1.65}
+.ab p.bio{margin-top:18px;color:var(--mut);font-size:15.5px}
+.ab .photo{position:relative;border-radius:clamp(18px,2vw,28px);overflow:hidden;aspect-ratio:4/5;background:var(--bg2)}
+.ab .photo img{width:100%;height:100%;object-fit:cover;object-position:center 18%}
+.ab .cap{margin-top:12px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:var(--ad);font-weight:500}
+
+/* services */
+.svc{padding:clamp(56px,8vw,100px) 0 0}
+.sg{display:grid;grid-template-columns:repeat(2,1fr);gap:clamp(14px,1.8vw,22px);margin-top:clamp(28px,4vw,48px)}
+.sc{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:28px 26px}
+.sc h3{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:26px;line-height:1.1;margin-bottom:6px}
+.sc .pr{font-family:Fraunces,Georgia,serif;font-size:18px;color:var(--ad);margin:0 0 12px}
+.sc ul{list-style:none}
+.sc li{font-size:14.5px;color:var(--mut);padding:8px 0;border-top:1px solid var(--line);display:flex;justify-content:space-between;gap:16px}
+.sc li:first-child{border-top:0}
+.sc li span.nm{flex:1}
+.sc li span.px{color:var(--ink);font-weight:500;white-space:nowrap}
+.sc .bk{display:inline-flex;margin-top:16px;font-size:11px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;color:var(--ad);border-bottom:1px solid currentColor;padding-bottom:3px}
+.sc .tag{display:inline-block;font-size:10px;font-weight:500;letter-spacing:.2em;text-transform:uppercase;background:var(--ad);color:#fff;border-radius:999px;padding:5px 10px;margin-bottom:12px}
+.note{text-align:center;color:var(--mut);font-size:13px;margin:22px auto 0;max-width:56ch}
+
+/* gallery */
+.peek{padding:clamp(64px,9vw,120px) 0 clamp(56px,8vw,100px)}
+.strip{display:grid;grid-template-columns:repeat(3,1fr);gap:clamp(10px,1.4vw,18px);margin-top:clamp(32px,4vw,52px)}
+.g{position:relative;overflow:hidden;border-radius:clamp(14px,1.6vw,22px);height:clamp(260px,28vw,400px);background:var(--bg2)}
+.g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.2,.7,.2,1)}
+.g:hover img{transform:scale(1.04)}
+.g:nth-child(even){margin-top:clamp(0px,2.4vw,32px)}
+
+/* reviews */
+.rvw{padding:0 0 clamp(64px,9vw,112px)}
+.big{text-align:center;max-width:640px;margin:28px auto 0}
+.big .n{font-family:Fraunces,Georgia,serif;font-size:clamp(56px,8vw,92px);line-height:1;color:var(--ad)}
+.big .stars{color:var(--a);letter-spacing:.2em;font-size:20px;margin:10px 0}
+.big p{color:var(--mut)}
+
+/* visit / closing */
+.closing{padding:0 0 clamp(64px,9vw,120px)}
+.cl{background:var(--bg2);border:1px solid var(--line);border-radius:clamp(22px,3vw,36px);padding:clamp(44px,7vw,88px) clamp(22px,5vw,64px);text-align:center;position:relative;overflow:hidden}
+.cl::before{content:"";position:absolute;width:420px;height:420px;border-radius:50%;left:-160px;bottom:-220px;background:color-mix(in srgb,var(--a) 16%,transparent)}
+.cl::after{content:"";position:absolute;width:260px;height:260px;border-radius:50%;right:-90px;top:-120px;border:1px solid color-mix(in srgb,var(--gold) 55%,transparent)}
+.cl>*{position:relative;z-index:1}
+.cl h2{margin-top:14px}
+.cl p{color:var(--mut);font-size:16px;max-width:44ch;margin:0 auto}
+.cl p.hrs{margin-top:22px;font-size:14.5px;letter-spacing:.02em;max-width:52ch}
+.cl p.hrs b{display:block;font-size:11px;font-weight:500;letter-spacing:.24em;text-transform:uppercase;color:var(--ad);margin-bottom:6px}
+.cl .cta{margin-top:30px}
+.cl .btn-o{border-color:rgba(44,33,28,.45);color:var(--ink);background:transparent;backdrop-filter:none}
+.cl .btn-o:hover{background:var(--ink);color:var(--bg)}
+.policies{margin-top:18px;font-size:13px;color:var(--mut)}
+
+footer{border-top:1px solid var(--line);padding:28px 0 34px;color:var(--mut);font-size:13px}
+footer .in{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer b{font-family:Fraunces,Georgia,serif;font-weight:500;font-size:19px;color:var(--ink);letter-spacing:.1em;text-transform:uppercase;margin-right:12px}
+footer a:hover{color:var(--ad)}
+
+.mbar{display:none}
+.lb{position:fixed;inset:0;z-index:90;background:rgba(30,24,21,.92);display:none;align-items:center;justify-content:center}.lb.on{display:flex}
+.lb img{max-width:92vw;max-height:84vh;border-radius:10px;object-fit:contain}
+.lb button{position:absolute;color:#fff;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.1)}.lb .ic{width:22px;height:22px}
+.lb .x{top:18px;right:18px}.lb .pv{left:14px;top:50%;transform:translateY(-50%)}.lb .nx{right:14px;top:50%;transform:translateY(-50%)}
+.lb .ct{position:absolute;bottom:20px;left:0;right:0;text-align:center;color:#eee;font-size:12px;letter-spacing:.2em}
+.rv{opacity:0;transform:translateY(16px);transition:opacity .9s ease,transform .9s ease}.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}}
+@media (max-width:980px){
+  .ab{grid-template-columns:1fr;gap:28px}
+  .ab .copy .orn,.ab h2,.ab .lede{text-align:center}
+  .ab .copy .orn{justify-content:center}
+  .ab .copy .orn::before{display:block}
+  .ab .photo{max-width:420px;margin:0 auto;width:100%}
+  .ab .cap{text-align:center}
+  .promo .card{grid-template-columns:1fr;text-align:center}
+  .promo .cta{justify-content:center}
+}
+@media (max-width:900px){.nav .l a:nth-child(n+3){display:none}.sg{grid-template-columns:1fr}}
+@media (max-width:767px){
+  :root{--nav:64px}
+  .nav .in{grid-template-columns:1fr auto;gap:12px}.nav .l{display:none}
+  .mark{text-align:left}.mark b{font-size:18px;letter-spacing:.18em}.mark small{font-size:8px;letter-spacing:.2em}
+  .pill{height:40px;padding:0 12px;font-size:11.5px}.pill span{display:none}
+  .hero{min-height:calc(100svh - var(--nav) - 74px)}
+  .hero::after{background:radial-gradient(90% 55% at 50% 42%,rgba(40,26,22,.5),rgba(40,26,22,.22) 75%),linear-gradient(180deg,rgba(40,26,22,.14),rgba(40,26,22,.38))}
+  .eyebrow{font-size:10px;letter-spacing:.18em;gap:10px;white-space:nowrap}
+  .eyebrow::before,.eyebrow::after{width:18px}
+  .h-in{padding:48px 22px 56px}.hero h1{font-size:clamp(40px,11.5vw,58px);margin:18px 0 16px}
+  .cta{flex-direction:column;align-items:stretch;gap:10px;max-width:340px;margin:28px auto 0}.btn{min-height:52px}
+  .promo{margin-top:-28px}
+  .strip{grid-template-columns:repeat(2,1fr)}.g{height:58vw;margin-top:0!important}
+  .g:first-child{grid-column:span 2;height:62vw}
+  .cl .cta{max-width:none}
+  body{padding-bottom:calc(74px + env(safe-area-inset-bottom,0px))}
+  .mbar{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:60;gap:10px;padding:10px 14px calc(10px + env(safe-area-inset-bottom,0px));background:rgba(247,241,236,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(44,33,28,.08)}
+  .mbar a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;min-height:52px;border-radius:999px;font-size:11.5px;font-weight:500;letter-spacing:.1em;text-transform:uppercase;border:1px solid rgba(44,33,28,.4)}
+  .mbar a.p{flex:1.6;background:var(--ad);border-color:var(--ad);color:#FFFCF8}
+  footer .in{flex-direction:column}
+  .nav .r{gap:8px}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap in">
+    <nav class="l">
+      <a href="#services"><span class="i-es">Servicios</span><span class="i-en">Services</span></a>
+      <a href="#peek"><span class="i-es">Fotos</span><span class="i-en">Photos</span></a>
+      <a href="#reviews"><span class="i-es">Reseñas</span><span class="i-en">Reviews</span></a>
+      <a href="#visit"><span class="i-es">Visítanos</span><span class="i-en">Visit</span></a>
+    </nav>
+    <a class="mark" href="#top"><b>Alea</b><small>Skincare &amp; Head Spa</small></a>
+    <div class="r">
+      <div class="lt" role="group" aria-label="Language">
+        <button type="button" data-set="es" aria-pressed="true">ES</button>
+        <button type="button" data-set="en" aria-pressed="false">EN</button>
+      </div>
+      <a class="pill wa" href="https://wa.me/16452410170" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5A8.5 8.5 0 1 1 11.2 4.2"/><path d="M20.5 20.5 19 16.2A8.5 8.5 0 0 0 21 12"/><path d="M9.2 9.8c.2 1.8 1.6 3.3 3.3 3.9l1.2-.7c.3-.2.7-.1.9.1l1.4 1.6c.3.3.2.8-.1 1A5.6 5.6 0 0 1 12 17.2 7.2 7.2 0 0 1 6.8 9.6c.2-.3.7-.4 1-.1l1.6 1.3c.3.2.4.6.2.9Z"/></svg>
+        <span>WhatsApp</span>
+      </a>
+      <a class="pill bkp" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg>
+        <span class="i-es">Reservar</span><span class="i-en">Book</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+<section class="hero">
+  <img class="poster" id="hp" src="hero-desktop.jpg" alt="" fetchpriority="high">
+  <div class="h-in">
+    <div class="eyebrow">North Miami · <span class="i-es">Spa capilar y skincare</span><span class="i-en">Head spa &amp; skincare</span></div>
+    <h1 class="i-es">Donde la piel <em>encuentra la energía.</em></h1>
+    <h1 class="i-en">Where skin <em>meets energy.</em></h1>
+    <p class="sub i-es">Tu refugio de belleza y relajación. Tratamientos de spa capilar y cuidado de la piel, de la raíz a la punta, en un estudio íntimo en Biscayne Boulevard.</p>
+    <p class="sub i-en">Your sanctuary for beauty and relaxation. Head spa and skin treatments that renew you from root to tip, in an intimate studio on Biscayne Boulevard.</p>
+    <div class="cta">
+      <a class="btn btn-s" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg>
+        <span class="i-es">Reservar en Booksy</span><span class="i-en">Book on Booksy</span>
+      </a>
+      <a class="btn btn-o" href="https://wa.me/16452410170" target="_blank" rel="noopener">
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11.5A8.5 8.5 0 1 1 11.2 4.2"/><path d="M20.5 20.5 19 16.2A8.5 8.5 0 0 0 21 12"/><path d="M9.2 9.8c.2 1.8 1.6 3.3 3.3 3.9l1.2-.7c.3-.2.7-.1.9.1l1.4 1.6c.3.3.2.8-.1 1A5.6 5.6 0 0 1 12 17.2 7.2 7.2 0 0 1 6.8 9.6c.2-.3.7-.4 1-.1l1.6 1.3c.3.2.4.6.2.9Z"/></svg>
+        WhatsApp
+      </a>
+    </div>
+    <div class="trust">
+      <span class="st">5.0 en Google</span>
+      <span>· 22 <span class="i-es">reseñas</span><span class="i-en">reviews</span></span>
+      <span><i class="dot" id="od"></i><b style="font-weight:400"><span id="os-es" class="i-es"></span><span id="os-en" class="i-en"></span></b></span>
+      <span>
+        <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        North Miami
+      </span>
+    </div>
+  </div>
+</section>
+
+<section class="promo" id="promo">
+  <div class="wrap">
+    <div class="card rv">
+      <div>
+        <div class="k">Diciembre 2026</div>
+        <h2 class="i-es">Promoción de Diciembre</h2>
+        <h2 class="i-en">December promotion</h2>
+        <p class="i-es">Este mes Alea tiene una promoción especial. Reserva por Booksy o escríbenos por WhatsApp para ver los detalles y agendar tu cita.</p>
+        <p class="i-en">Alea has a special offer this month. Book on Booksy or message us on WhatsApp for the details and to schedule your visit.</p>
+      </div>
+      <div class="cta">
+        <a class="btn btn-s" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener"><span class="i-es">Reservar ahora</span><span class="i-en">Book now</span></a>
+        <a class="btn btn-o" href="https://wa.me/16452410170" target="_blank" rel="noopener">WhatsApp</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <div class="wrap">
+    <div class="ab">
+      <div class="copy rv">
+        <div class="orn"><span class="i-es">El estudio</span><span class="i-en">The studio</span></div>
+        <h2 class="i-es">Un espacio íntimo, <em>una especialista.</em></h2>
+        <h2 class="i-en">An intimate studio, <em>one specialist.</em></h2>
+        <p class="lede i-es">En Alea, la belleza va más allá de la superficie: faciales a tu medida, spa capilar, microneedling y Access Bars®, con la atención personal de Susana.</p>
+        <p class="lede i-en">At Alea, beauty goes beyond the surface: customized facials, head spa, microneedling and Access Bars®, with Susana’s one-on-one care.</p>
+        <p class="bio i-es">Tu Head Spa comienza entendiendo lo que tu cuero cabelludo necesita. Antes de iniciar, se hace una evaluación para elegir el shampoo, las mascarillas y los productos adecuados, seguida de una limpieza profunda y un masaje relajante en cabeza y cuero cabelludo.</p>
+        <p class="bio i-en">Your head spa starts by understanding what your scalp needs. A short evaluation helps choose the right shampoo, masks and products, followed by a deep cleanse and a relaxing scalp and head massage.</p>
+      </div>
+      <figure class="photo rv">
+        <img src="g/02-s.webp" width="1050" height="1400" alt="Especialista de Alea Skincare &amp; Head Spa en el estudio de North Miami" loading="lazy" decoding="async">
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="svc" id="services">
+  <div class="wrap">
+    <div class="orn rv"><span class="i-es">Servicios</span><span class="i-en">Services</span></div>
+    <h2 class="rv i-es">Lo que mejor <em>sabemos hacer.</em></h2>
+    <h2 class="rv i-en">What we <em>do best.</em></h2>
+    <p class="lede rv i-es">Precios y duraciones de la carta de Booksy. Reserva en un minuto.</p>
+    <p class="lede rv i-en">Prices and times from the Booksy menu. Book in a minute.</p>
+    <div class="sg">
+      <div class="sc rv">
+        <span class="tag"><span class="i-es">El ritual</span><span class="i-en">The ritual</span></span>
+        <h3>Head Spa</h3>
+        <div class="pr i-es">Desde $129</div>
+        <div class="pr i-en">From $129</div>
+        <ul>
+          <li><span class="nm">Head Spa · 60 min</span><span class="px">$129</span></li>
+          <li><span class="nm">Head Spa · 90 min</span><span class="px">$189</span></li>
+          <li><span class="nm i-es">Tratamiento capilar / microneedling de cuero cabelludo · 60 min</span><span class="nm i-en">Scalp treatment microneedling · 60 min</span><span class="px">$179</span></li>
+        </ul>
+        <a class="bk" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener"><span class="i-es">Reservar Head Spa →</span><span class="i-en">Book Head Spa →</span></a>
+      </div>
+      <div class="sc rv">
+        <h3 class="i-es">Faciales</h3>
+        <h3 class="i-en">Facials</h3>
+        <div class="pr i-es">Desde $49</div>
+        <div class="pr i-en">From $49</div>
+        <ul>
+          <li><span class="nm i-es">Facial para embarazo · 30 min</span><span class="nm i-en">Facial for pregnancy · 30 min</span><span class="px">$49</span></li>
+          <li><span class="nm">Facial Express con microdermoabrasión · 30 min</span><span class="px">$59</span></li>
+          <li><span class="nm">Facial con microdermoabrasión · 60 min</span><span class="px">$99</span></li>
+          <li><span class="nm i-es">Facial de espalda · 60 min</span><span class="nm i-en">Back facial · 60 min</span><span class="px">$99</span></li>
+          <li><span class="nm i-es">Facial de drenaje linfático con aromaterapia · 60 min</span><span class="nm i-en">Lymphatic drainage facial with aromatherapy · 60 min</span><span class="px">$109</span></li>
+          <li><span class="nm">Hydrafacial · 60 min</span><span class="px">$129</span></li>
+          <li><span class="nm i-es">Facial de limpieza profunda · 1 h 10 min</span><span class="nm i-en">Deep cleansing facial · 1 hr 10 min</span><span class="px">$129</span></li>
+          <li><span class="nm i-es">Facial para acné · 60 min</span><span class="nm i-en">Acne facial · 60 min</span><span class="px">$129</span></li>
+        </ul>
+        <a class="bk" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener"><span class="i-es">Reservar un facial →</span><span class="i-en">Book a facial →</span></a>
+      </div>
+      <div class="sc rv">
+        <h3 class="i-es">Tratamientos de piel</h3>
+        <h3 class="i-en">Skin treatments</h3>
+        <div class="pr i-es">Desde $59</div>
+        <div class="pr i-en">From $59</div>
+        <ul>
+          <li><span class="nm">Dermaplaning · 40 min</span><span class="px">$59</span></li>
+          <li><span class="nm i-es">Radiofrecuencia facial · 60 min</span><span class="nm i-en">Facial radiofrequency · 60 min</span><span class="px">$120</span></li>
+          <li><span class="nm">Microneedling · 60 min</span><span class="px">$199</span></li>
+        </ul>
+        <a class="bk" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener"><span class="i-es">Reservar tratamiento →</span><span class="i-en">Book a treatment →</span></a>
+      </div>
+      <div class="sc rv">
+        <h3 class="i-es">Bienestar</h3>
+        <h3 class="i-en">Wellness</h3>
+        <div class="pr i-es">Desde $55</div>
+        <div class="pr i-en">From $55</div>
+        <ul>
+          <li><span class="nm i-es">Masaje linfático · 30 min</span><span class="nm i-en">Lymphatic massage · 30 min</span><span class="px">$55</span></li>
+          <li><span class="nm">Access Bars® · 60 min</span><span class="px">$333</span></li>
+        </ul>
+        <a class="bk" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener"><span class="i-es">Reservar bienestar →</span><span class="i-en">Book wellness →</span></a>
+      </div>
+    </div>
+    <p class="note i-es">Para clientas nuevas se requiere consulta. No se admiten acompañantes ni personas extra en la cita. Hay estacionamiento y se aceptan tarjetas.</p>
+    <p class="note i-en">A consultation is required for new clients. No guests or extra people are allowed at the appointment. Parking is available and credit cards are accepted.</p>
+  </div>
+</section>
+
+<section class="peek" id="peek">
+  <div class="wrap">
+    <div class="orn rv"><span class="i-es">Un primer vistazo</span><span class="i-en">A first look</span></div>
+    <h2 class="rv i-es">El estudio, <em>de verdad.</em></h2>
+    <h2 class="rv i-en">The studio, <em>as it is.</em></h2>
+    <p class="lede rv i-es">Fotos reales de Alea en North Miami. Toca una para verla más grande.</p>
+    <p class="lede rv i-en">Real photos from Alea in North Miami. Tap one to view it larger.</p>
+    <div class="strip">
+      <button class="g rv" data-i="0" aria-label="Foto 1, sala de tratamiento"><img src="g/01-s.webp" width="1050" height="1400" loading="lazy" decoding="async" alt="Sala de tratamiento de Alea Skincare &amp; Head Spa en North Miami"></button>
+      <button class="g rv" data-i="1" aria-label="Foto 2, especialista en el estudio"><img src="g/02-s.webp" width="1050" height="1400" loading="lazy" decoding="async" alt="Especialista de Alea en el estudio de North Miami"></button>
+      <button class="g rv" data-i="2" aria-label="Foto 3, tratamiento de head spa"><img src="g/03-s.webp" width="1099" height="1099" loading="lazy" decoding="async" alt="Tratamiento de head spa en Alea"></button>
+      <button class="g rv" data-i="3" aria-label="Foto 4, estudio con café"><img src="g/04-s.webp" width="1050" height="1400" loading="lazy" decoding="async" alt="Estudio de Alea preparado para una cita, con café"></button>
+      <button class="g rv" data-i="4" aria-label="Foto 5, facial"><img src="g/05-s.webp" width="1080" height="1080" loading="lazy" decoding="async" alt="Aplicación de una mascarilla facial en Alea"></button>
+      <button class="g rv" data-i="5" aria-label="Foto 6, sala de tratamiento por la tarde"><img src="g/06-s.webp" width="1050" height="1400" loading="lazy" decoding="async" alt="Sala de tratamiento de Alea con iluminación suave"></button>
+    </div>
+  </div>
+</section>
+
+<section class="rvw" id="reviews">
+  <div class="wrap">
+    <div class="orn rv"><span class="i-es">Reseñas</span><span class="i-en">Reviews</span></div>
+    <h2 class="rv i-es">Querida en <em>North Miami.</em></h2>
+    <h2 class="rv i-en">Loved in <em>North Miami.</em></h2>
+    <div class="big rv">
+      <div class="n">5.0</div>
+      <div class="stars" aria-label="5 de 5">★★★★★</div>
+      <p class="i-es">22 reseñas en Google, todas a 5.0. Las mejores palabras de tus clientas vivirían aquí.</p>
+      <p class="i-en">22 Google reviews, all at 5.0. Your favorite client quotes would live right here.</p>
+    </div>
+  </div>
+</section>
+
+<section class="closing" id="visit">
+  <div class="wrap">
+    <div class="cl rv">
+      <div class="orn"><span class="i-es">Visítanos</span><span class="i-en">Visit us</span></div>
+      <h2 class="i-es">Tu próxima cita <em>está a un toque.</em></h2>
+      <h2 class="i-en">Your next appointment <em>is one tap away.</em></h2>
+      <p class="i-es">Reserva en Booksy o escríbenos por WhatsApp y te encontramos un horario.</p>
+      <p class="i-en">Book on Booksy or message us on WhatsApp and we’ll find you a time.</p>
+      <p class="hrs">
+        <b class="i-es">Encuéntranos</b><b class="i-en">Find us</b>
+        14740 Biscayne Blvd, Suite 5<br>North Miami, FL 33181
+      </p>
+      <p class="hrs">
+        <b class="i-es">Horario</b><b class="i-en">Hours</b>
+        <span class="i-es">Lunes a sábado · 10:00 a.m. – 7:00 p.m.<br>Domingo · cerrado</span>
+        <span class="i-en">Monday–Saturday · 10:00 AM – 7:00 PM<br>Sunday · closed</span>
+      </p>
+      <p class="policies i-es">Consulta requerida para clientas nuevas. Estacionamiento disponible.</p>
+      <p class="policies i-en">Consultation required for new clients. Parking available.</p>
+      <div class="cta">
+        <a class="btn btn-s" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg>
+          <span class="i-es">Reservar</span><span class="i-en">Book</span>
+        </a>
+        <a class="btn btn-o" href="https://wa.me/16452410170" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="btn btn-o" href="https://www.google.com/maps/search/?api=1&amp;query=Alea%20Skincare%20and%20Head%20Spa%2C%2014740%20Biscayne%20Blvd%20Ste%205%2C%20North%20Miami%2C%20FL%2033181" target="_blank" rel="noopener">
+          <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+          <span class="i-es">Cómo llegar</span><span class="i-en">Get directions</span>
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap in">
+    <div><b>Alea</b>14740 Biscayne Blvd, Suite 5, North Miami, FL 33181</div>
+    <div><a href="tel:+16452410170">(645) 241-0170</a> · <a href="https://www.instagram.com/aleaskincareandheadspa/" target="_blank" rel="noopener">@aleaskincareandheadspa</a></div>
+  </div>
+</footer>
+
+<div class="mbar" id="mb">
+  <a class="p" href="https://aleaskincareandheadspa.booksy.com/a/" target="_blank" rel="noopener">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4.5" width="18" height="16" rx="2"/><path d="M16 2.5v4M8 2.5v4M3 10h18"/></svg>
+    <span class="i-es">Reservar</span><span class="i-en">Book</span>
+  </a>
+  <a href="https://wa.me/16452410170" target="_blank" rel="noopener">WhatsApp</a>
+  <a href="https://www.google.com/maps/search/?api=1&amp;query=Alea%20Skincare%20and%20Head%20Spa%2C%2014740%20Biscayne%20Blvd%20Ste%205%2C%20North%20Miami%2C%20FL%2033181" target="_blank" rel="noopener">
+    <svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>
+    Map
+  </a>
+</div>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Fotos">
+  <button class="x" aria-label="Cerrar"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+  <button class="pv" aria-label="Anterior"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg></button>
+  <img id="lbi" alt="">
+  <button class="nx" aria-label="Siguiente"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></button>
+  <div class="ct" id="lbc"></div>
+</div>
+
+<script>
+(function(){
+var de=document.documentElement;
+function setL(l){de.setAttribute('data-l',l);de.lang=l;document.querySelectorAll('.lt button').forEach(function(b){b.setAttribute('aria-pressed',b.dataset.set==l?'true':'false')})}
+var q=(location.search.match(/[?&]lang=(en|es)/)||[])[1];
+setL(q||de.getAttribute('data-l')||'es');
+document.querySelectorAll('.lt button').forEach(function(b){b.onclick=function(){setL(b.dataset.set)}});
+var mob=matchMedia('(max-width:767px)').matches,hp=document.getElementById('hp');
+hp.src=(mob?'hero-mobile':'hero-desktop')+'.jpg';
+var io=new IntersectionObserver(function(es){es.forEach(function(q){if(q.isIntersecting){q.target.classList.add('in');io.unobserve(q.target)}})},{rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+var H=[[[600,1140]],[[600,1140]],[[600,1140]],[[600,1140]],[[600,1140]],[[600,1140]],null],TZ="America/New_York",TX={"en":{"o":"Open now · until ","c":"Closed now · opens ","tm":"tomorrow","td":"today","ds":["Mon","Tue","Wed","Thu","Fri","Sat","Sun"]},"es":{"o":"Abierto ahora · hasta las ","c":"Cerrado ahora · abre ","tm":"mañana","td":"hoy","ds":["Lun","Mar","Mié","Jue","Vie","Sáb","Dom"]}};
+if(H)try{var f=new Intl.DateTimeFormat('en-US',{timeZone:TZ,weekday:'short',hour:'numeric',minute:'numeric',hour12:false}).formatToParts(new Date()),o={};f.forEach(function(p){o[p.type]=p.value});
+var d=['Mon','Tue','Wed','Thu','Fri','Sat','Sun'].indexOf(o.weekday),m=(+o.hour%24)*60+(+o.minute),t=H[d]||[];
+function fm(x){var h=Math.floor(x/60),mm=x%60,ap=h<12?'AM':'PM';h=h%12||12;return h+(mm?':'+(mm<10?'0':'')+mm:'')+' '+ap}
+var od=document.getElementById('od'),cur=null;t.forEach(function(iv){if(m>=iv[0]&&m<iv[1])cur=iv});if(od&&!cur)od.classList.add('off');
+['en','es'].forEach(function(l){var os=document.getElementById('os-'+l),X=TX[l];if(!os)return;
+if(cur){os.textContent=X.o+fm(cur[1])}else{var done=0;for(var k=0;k<8&&!done;k++){var dd=(d+k)%7,tt=H[dd]||[];for(var j=0;j<tt.length;j++){if(k>0||m<tt[j][0]){os.textContent=X.c+(k==0?X.td:k==1?X.tm:X.ds[dd])+' '+fm(tt[j][0]);done=1;break}}}}})}catch(e){}
+var G=["g/01","g/02","g/03","g/04","g/05","g/06"],lb=document.getElementById('lb'),li=document.getElementById('lbi'),lc=document.getElementById('lbc'),cur2=0;
+function show(i){cur2=(i+G.length)%G.length;li.src=G[cur2]+'.webp';lc.textContent=(cur2+1)+' / '+G.length;lb.classList.add('on');document.body.style.overflow='hidden'}
+function hide(){lb.classList.remove('on');document.body.style.overflow=''}
+document.querySelectorAll('.g').forEach(function(b){b.addEventListener('click',function(){show(+b.dataset.i)})});
+lb.querySelector('.x').onclick=hide;lb.querySelector('.pv').onclick=function(ev){ev.stopPropagation();show(cur2-1)};lb.querySelector('.nx').onclick=function(ev){ev.stopPropagation();show(cur2+1)};
+lb.addEventListener('click',function(ev){if(ev.target===lb)hide()});
+addEventListener('keydown',function(ev){if(!lb.classList.contains('on'))return;if(ev.key==='Escape')hide();if(ev.key==='ArrowLeft')show(cur2-1);if(ev.key==='ArrowRight')show(cur2+1)});
+var sx=0;lb.addEventListener('touchstart',function(ev){sx=ev.touches[0].clientX},{passive:true});lb.addEventListener('touchend',function(ev){var dx=ev.changedTouches[0].clientX-sx;if(Math.abs(dx)>40)show(cur2+(dx<0?1:-1))});
+})();
+</script>
+</body>
+</html>
